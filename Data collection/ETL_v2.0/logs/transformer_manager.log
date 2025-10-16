@@ -1,0 +1,712 @@
+2025-07-06 22:59:21,681 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-06 22:59:21,682 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-06 22:59:21,683 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-06 22:59:24,120 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-06 22:59:24,133 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-06 22:59:26,319 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-06 22:59:26,332 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-06 22:59:28,899 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-06 22:59:28,913 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-06 22:59:31,556 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-06 22:59:31,569 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-06 22:59:34,583 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-06 22:59:34,597 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-06 22:59:37,119 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-06 22:59:37,131 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-06 22:59:39,417 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-06 22:59:39,430 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-06 22:59:42,128 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-06 22:59:42,141 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-06 22:59:44,806 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-06 22:59:44,819 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-06 22:59:47,342 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-06 22:59:47,357 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-06 22:59:50,191 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-06 22:59:50,205 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-06 22:59:52,389 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-06 22:59:52,400 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-06 23:00:01,037 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-06 23:00:52,876 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-06 23:02:02,844 - LoggerClass - ERROR - Error in transform: 'MatchStatTransformer' object has no attribute 'transform_data'
+2025-07-06 23:02:17,580 - LoggerClass - ERROR - Traceback (most recent call last):
+  File "d:\Coding\Project - team based\squadify\Data collection\ETL_v2.0\transformer.py", line 384, in transform
+    return transformer.transform_data(df_copy, columns_datatypes) # transform function is called on the transformer instance
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'MatchStatTransformer' object has no attribute 'transform_data'
+
+2025-07-06 23:19:27,296 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-06 23:19:27,297 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-06 23:19:27,297 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-06 23:19:29,542 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-06 23:19:29,553 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-06 23:19:31,977 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-06 23:19:31,990 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-06 23:19:35,147 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-06 23:19:35,160 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-06 23:19:37,446 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-06 23:19:37,463 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-06 23:19:39,990 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-06 23:19:40,002 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-06 23:19:42,443 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-06 23:19:42,456 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-06 23:19:45,833 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-06 23:19:45,845 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-06 23:19:48,377 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-06 23:19:48,391 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-06 23:19:51,429 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-06 23:19:51,442 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-06 23:19:55,063 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-06 23:19:55,076 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-06 23:19:58,273 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-06 23:19:58,287 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-06 23:20:00,779 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-06 23:20:00,792 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-06 23:20:19,755 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-06 23:20:48,251 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-06 23:21:02,715 - LoggerClass - ERROR - Error in transform: 'MatchStatTransformer' object has no attribute 'transform_data'
+2025-07-07 00:04:45,694 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 00:04:45,696 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 00:04:45,696 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 00:04:48,757 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:04:48,773 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 00:04:51,163 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:04:51,175 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 00:04:53,659 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:04:53,671 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 00:04:56,715 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:04:56,727 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 00:04:59,311 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:04:59,324 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 00:05:01,744 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:05:01,756 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 00:05:04,656 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:05:04,670 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 00:05:07,339 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:05:07,355 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 00:05:09,850 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:05:09,864 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 00:05:12,954 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:05:12,967 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 00:05:15,346 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:05:15,359 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 00:05:17,358 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 00:05:17,371 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 00:06:23,652 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 00:07:53,915 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 00:08:01,410 - LoggerClass - ERROR - Error in transform: 'MatchStatTransformer' object has no attribute 'transform_data'
+2025-07-07 00:08:37,533 - LoggerClass - ERROR - Traceback (most recent call last):
+  File "d:\Coding\Project - team based\squadify\Data collection\ETL_v2.0\transformer.py", line 408, in transform
+    transformed_data = transformer.transform_data(df_copy, columns_datatypes) # transform function is called on the transformer instance
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'MatchStatTransformer' object has no attribute 'transform_data'
+
+2025-07-07 00:13:49,270 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 00:13:49,271 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 00:13:49,271 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 00:13:52,181 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:13:52,195 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 00:13:54,638 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:13:54,652 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 00:13:57,169 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:13:57,181 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 00:13:59,544 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:13:59,559 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 00:14:01,976 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:14:01,990 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 00:14:04,735 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:14:04,749 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 00:14:07,352 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:14:07,364 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 00:14:14,729 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:14:14,742 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 00:14:17,471 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:14:17,487 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 00:14:19,975 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:14:19,990 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 00:14:22,344 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:14:22,356 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 00:14:26,842 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 00:14:26,855 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 00:14:36,290 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 00:14:42,538 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 00:14:53,611 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 00:14:53,612 - LoggerClass - INFO - Handling null values
+2025-07-07 00:14:53,649 - LoggerClass - INFO - Splitting margin column
+2025-07-07 00:14:53,664 - LoggerClass - INFO - Creating match_id
+2025-07-07 00:14:53,722 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 00:14:53,727 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 00:14:53,744 - LoggerClass - INFO - Converting data types
+2025-07-07 00:17:28,722 - LoggerClass - INFO - Saved 2360 records to espn_data\matchesStat_result.csv
+2025-07-07 00:17:34,976 - DataMerger - INFO - Creating new group data for matchStat with table matchesStat_result
+2025-07-07 00:17:44,121 - ESPNScraperManager - INFO - Scraping table matchesStat_match from group matchStat
+2025-07-07 00:17:49,715 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_match from group: matchStat
+2025-07-07 00:17:49,716 - LoggerClass - INFO - Fetching page 1 for matchesStat_match...
+2025-07-07 00:17:52,208 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:17:52,224 - LoggerClass - INFO - Fetching page 2 for matchesStat_match...
+2025-07-07 00:17:54,657 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:17:54,673 - LoggerClass - INFO - Fetching page 3 for matchesStat_match...
+2025-07-07 00:17:57,329 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:17:57,342 - LoggerClass - INFO - Fetching page 4 for matchesStat_match...
+2025-07-07 00:18:00,010 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:18:00,024 - LoggerClass - INFO - Fetching page 5 for matchesStat_match...
+2025-07-07 00:18:02,855 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:18:02,871 - LoggerClass - INFO - Fetching page 6 for matchesStat_match...
+2025-07-07 00:18:05,522 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:18:05,537 - LoggerClass - INFO - Fetching page 7 for matchesStat_match...
+2025-07-07 00:18:08,230 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:18:08,243 - LoggerClass - INFO - Fetching page 8 for matchesStat_match...
+2025-07-07 00:18:10,939 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:18:10,970 - LoggerClass - INFO - Fetching page 9 for matchesStat_match...
+2025-07-07 00:18:13,502 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:18:13,515 - LoggerClass - INFO - Fetching page 10 for matchesStat_match...
+2025-07-07 00:18:16,125 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:18:16,137 - LoggerClass - INFO - Fetching page 11 for matchesStat_match...
+2025-07-07 00:18:18,668 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:18:18,682 - LoggerClass - INFO - Fetching page 12 for matchesStat_match...
+2025-07-07 00:18:21,002 - LoggerClass - INFO - Processed 140 records from page 12
+2025-07-07 00:18:21,012 - LoggerClass - INFO - Reached last page for matchesStat_match
+2025-07-07 00:18:34,034 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 00:18:38,362 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 00:18:39,067 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 00:18:39,068 - LoggerClass - INFO - Handling null values
+2025-07-07 00:18:39,100 - LoggerClass - INFO - Splitting margin column
+2025-07-07 00:18:39,100 - LoggerClass - INFO - Creating match_id
+2025-07-07 00:18:39,116 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 00:18:39,118 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 00:18:39,128 - LoggerClass - INFO - Converting data types
+2025-07-07 00:19:02,031 - LoggerClass - INFO - Saved 2340 records to espn_data\matchesStat_match.csv
+2025-07-07 00:19:14,682 - DataMerger - INFO - Merging table matchesStat_match into group matchStat
+2025-07-07 00:19:31,030 - DataMerger - INFO - Saved merged data for group matchStat to espn_data\matchStat_merged.csv
+2025-07-07 00:19:47,067 - root - INFO - Scraping completed successfully
+2025-07-07 00:19:47,970 - root - INFO - Data saved to espn_data folder
+2025-07-07 00:40:04,003 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 00:40:10,259 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 00:40:10,260 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 00:40:12,848 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:40:12,861 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 00:40:16,075 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:40:16,087 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 00:40:18,330 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:40:18,343 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 00:40:20,743 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:40:20,756 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 00:40:23,463 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:40:23,476 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 00:40:25,927 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:40:25,941 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 00:40:29,097 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:40:29,111 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 00:40:31,304 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:40:31,319 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 00:40:33,657 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:40:33,669 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 00:40:36,117 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:40:36,130 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 00:40:38,741 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:40:38,754 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 00:40:40,953 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 00:40:40,964 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 00:40:50,221 - LoggerClass - INFO - Saved 2360 records to espn_data\matchesStat_result.csv
+2025-07-07 00:41:26,937 - DataMerger - INFO - Creating new group data for matchStat with table matchesStat_result
+2025-07-07 00:41:26,939 - ESPNScraperManager - INFO - Scraping table matchesStat_match from group matchStat
+2025-07-07 00:41:30,058 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_match from group: matchStat
+2025-07-07 00:41:30,059 - LoggerClass - INFO - Fetching page 1 for matchesStat_match...
+2025-07-07 00:41:32,828 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:41:32,840 - LoggerClass - INFO - Fetching page 2 for matchesStat_match...
+2025-07-07 00:41:36,158 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:41:36,172 - LoggerClass - INFO - Fetching page 3 for matchesStat_match...
+2025-07-07 00:41:38,590 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:41:38,604 - LoggerClass - INFO - Fetching page 4 for matchesStat_match...
+2025-07-07 00:41:42,429 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:41:42,442 - LoggerClass - INFO - Fetching page 5 for matchesStat_match...
+2025-07-07 00:41:45,456 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:41:45,470 - LoggerClass - INFO - Fetching page 6 for matchesStat_match...
+2025-07-07 00:41:47,837 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:41:47,852 - LoggerClass - INFO - Fetching page 7 for matchesStat_match...
+2025-07-07 00:41:50,620 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:41:50,634 - LoggerClass - INFO - Fetching page 8 for matchesStat_match...
+2025-07-07 00:41:53,922 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:41:53,937 - LoggerClass - INFO - Fetching page 9 for matchesStat_match...
+2025-07-07 00:41:56,925 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:41:56,940 - LoggerClass - INFO - Fetching page 10 for matchesStat_match...
+2025-07-07 00:41:59,601 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:41:59,617 - LoggerClass - INFO - Fetching page 11 for matchesStat_match...
+2025-07-07 00:42:01,859 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:42:01,872 - LoggerClass - INFO - Fetching page 12 for matchesStat_match...
+2025-07-07 00:42:04,491 - LoggerClass - INFO - Processed 140 records from page 12
+2025-07-07 00:42:04,501 - LoggerClass - INFO - Reached last page for matchesStat_match
+2025-07-07 00:42:11,912 - LoggerClass - INFO - Saved 2340 records to espn_data\matchesStat_match.csv
+2025-07-07 00:42:16,757 - DataMerger - INFO - Merging table matchesStat_match into group matchStat
+2025-07-07 00:42:16,758 - DataMerger - WARNING - Missing merge keys: DF1: ['match_id'], DF2: ['match_id']
+2025-07-07 00:44:10,371 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 00:44:14,884 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 00:44:18,905 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 00:44:18,907 - LoggerClass - INFO - Handling null values
+2025-07-07 00:44:18,924 - LoggerClass - INFO - Splitting margin column
+2025-07-07 00:44:18,925 - LoggerClass - INFO - Creating match_id
+2025-07-07 00:44:18,944 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 00:44:18,946 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 00:44:18,954 - LoggerClass - INFO - Converting data types
+2025-07-07 00:44:18,970 - LoggerClass - INFO - Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+2025-07-07 00:44:30,204 - DataMerger - INFO - Saved merged data for group matchStat to espn_data\matchStat_merged.csv
+2025-07-07 00:45:53,931 - root - INFO - Scraping completed successfully
+2025-07-07 00:45:53,932 - root - INFO - Data saved to espn_data folder
+2025-07-07 00:53:08,562 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 00:53:11,499 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 00:53:11,500 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 00:53:14,102 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:53:14,115 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 00:53:17,222 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:53:17,235 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 00:53:19,931 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:53:19,944 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 00:53:22,466 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:53:22,479 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 00:53:24,878 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:53:24,890 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 00:53:27,532 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:53:27,548 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 00:53:29,888 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:53:29,901 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 00:53:32,047 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:53:32,059 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 00:53:34,419 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:53:34,433 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 00:53:37,056 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:53:37,070 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 00:53:40,253 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:53:40,267 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 00:53:42,471 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 00:53:42,482 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 00:56:46,330 - LoggerClass - INFO - Saved 2360 records to espn_data\matchesStat_result.csv
+2025-07-07 00:56:46,330 - DataMerger - INFO - Creating new group data for matchStat with table matchesStat_result
+2025-07-07 00:56:46,331 - ESPNScraperManager - INFO - Scraping table matchesStat_match from group matchStat
+2025-07-07 00:56:50,962 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_match from group: matchStat
+2025-07-07 00:56:50,963 - LoggerClass - INFO - Fetching page 1 for matchesStat_match...
+2025-07-07 00:56:54,844 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 00:56:54,858 - LoggerClass - INFO - Fetching page 2 for matchesStat_match...
+2025-07-07 00:56:59,048 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 00:56:59,061 - LoggerClass - INFO - Fetching page 3 for matchesStat_match...
+2025-07-07 00:57:01,949 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 00:57:01,962 - LoggerClass - INFO - Fetching page 4 for matchesStat_match...
+2025-07-07 00:57:04,508 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 00:57:04,521 - LoggerClass - INFO - Fetching page 5 for matchesStat_match...
+2025-07-07 00:57:07,034 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 00:57:07,049 - LoggerClass - INFO - Fetching page 6 for matchesStat_match...
+2025-07-07 00:57:09,392 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 00:57:09,404 - LoggerClass - INFO - Fetching page 7 for matchesStat_match...
+2025-07-07 00:57:11,913 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 00:57:11,927 - LoggerClass - INFO - Fetching page 8 for matchesStat_match...
+2025-07-07 00:57:14,651 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 00:57:14,663 - LoggerClass - INFO - Fetching page 9 for matchesStat_match...
+2025-07-07 00:57:17,328 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 00:57:17,342 - LoggerClass - INFO - Fetching page 10 for matchesStat_match...
+2025-07-07 00:57:20,702 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 00:57:20,716 - LoggerClass - INFO - Fetching page 11 for matchesStat_match...
+2025-07-07 00:57:23,728 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 00:57:23,741 - LoggerClass - INFO - Fetching page 12 for matchesStat_match...
+2025-07-07 00:57:26,155 - LoggerClass - INFO - Processed 140 records from page 12
+2025-07-07 00:57:26,168 - LoggerClass - INFO - Reached last page for matchesStat_match
+2025-07-07 00:58:57,615 - LoggerClass - INFO - Saved 2340 records to espn_data\matchesStat_match.csv
+2025-07-07 00:58:57,616 - DataMerger - INFO - Merging table matchesStat_match into group matchStat
+2025-07-07 00:58:57,616 - DataMerger - WARNING - Missing merge keys: DF1: ['match_id'], DF2: ['match_id']
+2025-07-07 01:00:29,676 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 01:00:33,891 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 01:00:33,892 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 01:00:36,467 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 01:00:36,480 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 01:00:38,731 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 01:00:38,746 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 01:00:40,991 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 01:00:41,003 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 01:00:43,558 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 01:00:43,571 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 01:00:45,887 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 01:00:45,900 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 01:00:48,211 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 01:00:48,223 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 01:00:50,694 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 01:00:50,709 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 01:00:53,079 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 01:00:53,091 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 01:00:55,314 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 01:00:55,328 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 01:00:57,812 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 01:00:57,825 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 01:01:00,081 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 01:01:00,093 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 01:01:02,100 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 01:01:02,112 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 01:02:07,364 - LoggerClass - INFO - Saved 2360 records to espn_data\matchesStat_result.csv
+2025-07-07 01:02:07,365 - DataMerger - INFO - Creating new group data for matchStat with table matchesStat_result
+2025-07-07 01:02:07,365 - ESPNScraperManager - INFO - Scraping table matchesStat_match from group matchStat
+2025-07-07 01:02:10,235 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_match from group: matchStat
+2025-07-07 01:02:10,236 - LoggerClass - INFO - Fetching page 1 for matchesStat_match...
+2025-07-07 01:02:11,694 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 01:02:11,706 - LoggerClass - INFO - Fetching page 2 for matchesStat_match...
+2025-07-07 01:02:13,293 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 01:02:13,306 - LoggerClass - INFO - Fetching page 3 for matchesStat_match...
+2025-07-07 01:02:14,719 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 01:02:14,732 - LoggerClass - INFO - Fetching page 4 for matchesStat_match...
+2025-07-07 01:02:16,079 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 01:02:16,092 - LoggerClass - INFO - Fetching page 5 for matchesStat_match...
+2025-07-07 01:02:17,643 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 01:02:17,656 - LoggerClass - INFO - Fetching page 6 for matchesStat_match...
+2025-07-07 01:02:18,907 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 01:02:18,920 - LoggerClass - INFO - Fetching page 7 for matchesStat_match...
+2025-07-07 01:02:20,465 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 01:02:20,480 - LoggerClass - INFO - Fetching page 8 for matchesStat_match...
+2025-07-07 01:02:21,685 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 01:02:21,700 - LoggerClass - INFO - Fetching page 9 for matchesStat_match...
+2025-07-07 01:02:23,077 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 01:02:23,091 - LoggerClass - INFO - Fetching page 10 for matchesStat_match...
+2025-07-07 01:02:24,332 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 01:02:24,346 - LoggerClass - INFO - Fetching page 11 for matchesStat_match...
+2025-07-07 01:02:25,480 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 01:02:25,494 - LoggerClass - INFO - Fetching page 12 for matchesStat_match...
+2025-07-07 01:02:26,622 - LoggerClass - INFO - Processed 140 records from page 12
+2025-07-07 01:02:26,631 - LoggerClass - INFO - Reached last page for matchesStat_match
+2025-07-07 01:03:34,671 - LoggerClass - INFO - Saved 2340 records to espn_data\matchesStat_match.csv
+2025-07-07 01:03:34,671 - DataMerger - INFO - Merging table matchesStat_match into group matchStat
+2025-07-07 01:03:36,991 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 01:03:40,859 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 01:03:44,315 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 01:03:44,316 - LoggerClass - INFO - Handling null values
+2025-07-07 01:03:44,334 - LoggerClass - INFO - Splitting margin column
+2025-07-07 01:03:44,335 - LoggerClass - INFO - Creating match_id
+2025-07-07 01:03:44,354 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 01:03:44,357 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 01:03:44,363 - LoggerClass - INFO - Converting data types
+2025-07-07 01:03:44,378 - LoggerClass - INFO - Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+2025-07-07 01:03:47,847 - DataMerger - INFO - Saved merged data for group matchStat to espn_data\matchStat_merged.csv
+2025-07-07 01:03:47,848 - root - INFO - Scraping completed successfully
+2025-07-07 01:03:47,848 - root - INFO - Data saved to espn_data folder
+2025-07-07 19:00:50,566 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 19:01:19,306 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 19:01:19,307 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 19:01:22,904 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 19:01:22,990 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 19:01:26,869 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 19:01:26,957 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 19:01:30,424 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 19:01:30,509 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 19:01:35,227 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 19:01:35,313 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 19:01:38,256 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 19:01:38,342 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 19:01:41,490 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 19:01:41,573 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 19:01:46,110 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 19:01:46,194 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 19:01:51,337 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 19:01:51,422 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 19:01:54,446 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 19:01:54,531 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 19:01:57,363 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 19:01:57,447 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 19:02:00,486 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 19:02:00,568 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 19:02:03,605 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 19:02:03,672 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 19:02:03,682 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 19:02:22,199 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 19:02:32,431 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 19:02:32,432 - LoggerClass - INFO - Handling null values
+2025-07-07 19:02:32,485 - LoggerClass - INFO - Splitting margin column
+2025-07-07 19:02:32,504 - LoggerClass - INFO - Creating match_id
+2025-07-07 19:02:32,539 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 19:02:32,543 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 19:02:32,552 - LoggerClass - INFO - Converting data types
+2025-07-07 19:02:36,898 - LoggerClass - INFO - Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+2025-07-07 19:24:41,565 - ESPNScraperManager - INFO - Scraping table matchesStat_result from group matchStat
+2025-07-07 19:24:46,560 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_result from group: matchStat
+2025-07-07 19:24:46,561 - LoggerClass - INFO - Fetching page 1 for matchesStat_result...
+2025-07-07 19:24:49,235 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 19:24:49,248 - LoggerClass - INFO - Fetching page 2 for matchesStat_result...
+2025-07-07 19:24:51,726 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 19:24:51,738 - LoggerClass - INFO - Fetching page 3 for matchesStat_result...
+2025-07-07 19:24:54,756 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 19:24:54,768 - LoggerClass - INFO - Fetching page 4 for matchesStat_result...
+2025-07-07 19:24:57,973 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 19:24:57,987 - LoggerClass - INFO - Fetching page 5 for matchesStat_result...
+2025-07-07 19:25:00,290 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 19:25:00,302 - LoggerClass - INFO - Fetching page 6 for matchesStat_result...
+2025-07-07 19:25:02,954 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 19:25:02,968 - LoggerClass - INFO - Fetching page 7 for matchesStat_result...
+2025-07-07 19:25:06,330 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 19:25:06,342 - LoggerClass - INFO - Fetching page 8 for matchesStat_result...
+2025-07-07 19:25:08,793 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 19:25:08,806 - LoggerClass - INFO - Fetching page 9 for matchesStat_result...
+2025-07-07 19:25:11,425 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 19:25:11,438 - LoggerClass - INFO - Fetching page 10 for matchesStat_result...
+2025-07-07 19:25:13,760 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 19:25:13,774 - LoggerClass - INFO - Fetching page 11 for matchesStat_result...
+2025-07-07 19:25:16,336 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 19:25:16,348 - LoggerClass - INFO - Fetching page 12 for matchesStat_result...
+2025-07-07 19:25:18,526 - LoggerClass - INFO - Processed 160 records from page 12
+2025-07-07 19:25:18,539 - LoggerClass - INFO - Reached last page for matchesStat_result
+2025-07-07 19:25:18,545 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 19:25:22,283 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 19:25:27,088 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 19:25:27,089 - LoggerClass - INFO - Handling null values
+2025-07-07 19:25:27,105 - LoggerClass - INFO - Splitting margin column
+2025-07-07 19:25:27,112 - LoggerClass - INFO - Creating match_id
+2025-07-07 19:25:27,134 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 19:25:27,136 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 19:25:27,144 - LoggerClass - INFO - Converting data types
+2025-07-07 19:25:27,166 - LoggerClass - INFO - Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+2025-07-07 19:25:29,801 - LoggerClass - ERROR - Error saving data to matchesStat_result.csv: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-07-07 19:25:29,802 - DataMerger - INFO - Creating new group data for matchStat with table matchesStat_result
+2025-07-07 19:26:51,937 - ESPNScraperManager - INFO - Scraping table matchesStat_match from group matchStat
+2025-07-07 19:27:07,641 - ESPNScraperManager - INFO - Starting to scrape table: matchesStat_match from group: matchStat
+2025-07-07 19:27:07,642 - LoggerClass - INFO - Fetching page 1 for matchesStat_match...
+2025-07-07 19:27:11,822 - LoggerClass - INFO - Processed 200 records from page 1
+2025-07-07 19:27:11,836 - LoggerClass - INFO - Fetching page 2 for matchesStat_match...
+2025-07-07 19:27:14,422 - LoggerClass - INFO - Processed 200 records from page 2
+2025-07-07 19:27:14,435 - LoggerClass - INFO - Fetching page 3 for matchesStat_match...
+2025-07-07 19:27:16,864 - LoggerClass - INFO - Processed 200 records from page 3
+2025-07-07 19:27:16,876 - LoggerClass - INFO - Fetching page 4 for matchesStat_match...
+2025-07-07 19:27:19,237 - LoggerClass - INFO - Processed 200 records from page 4
+2025-07-07 19:27:19,250 - LoggerClass - INFO - Fetching page 5 for matchesStat_match...
+2025-07-07 19:27:25,579 - LoggerClass - INFO - Processed 200 records from page 5
+2025-07-07 19:27:25,592 - LoggerClass - INFO - Fetching page 6 for matchesStat_match...
+2025-07-07 19:27:28,263 - LoggerClass - INFO - Processed 200 records from page 6
+2025-07-07 19:27:28,276 - LoggerClass - INFO - Fetching page 7 for matchesStat_match...
+2025-07-07 19:27:30,938 - LoggerClass - INFO - Processed 200 records from page 7
+2025-07-07 19:27:30,951 - LoggerClass - INFO - Fetching page 8 for matchesStat_match...
+2025-07-07 19:27:33,411 - LoggerClass - INFO - Processed 200 records from page 8
+2025-07-07 19:27:33,425 - LoggerClass - INFO - Fetching page 9 for matchesStat_match...
+2025-07-07 19:27:35,952 - LoggerClass - INFO - Processed 200 records from page 9
+2025-07-07 19:27:35,967 - LoggerClass - INFO - Fetching page 10 for matchesStat_match...
+2025-07-07 19:27:38,576 - LoggerClass - INFO - Processed 200 records from page 10
+2025-07-07 19:27:38,588 - LoggerClass - INFO - Fetching page 11 for matchesStat_match...
+2025-07-07 19:27:41,259 - LoggerClass - INFO - Processed 200 records from page 11
+2025-07-07 19:27:41,271 - LoggerClass - INFO - Fetching page 12 for matchesStat_match...
+2025-07-07 19:27:43,211 - LoggerClass - INFO - Processed 140 records from page 12
+2025-07-07 19:27:43,219 - LoggerClass - INFO - Reached last page for matchesStat_match
+2025-07-07 19:27:43,224 - LoggerClass - INFO - Transforming data using matchStat_transform
+2025-07-07 19:27:48,553 - LoggerClass - INFO - Using transformer: matchStat_transform
+2025-07-07 19:27:50,672 - LoggerClass - INFO - Transforming match statistics
+2025-07-07 19:27:50,673 - LoggerClass - INFO - Handling null values
+2025-07-07 19:27:50,689 - LoggerClass - INFO - Splitting margin column
+2025-07-07 19:27:50,690 - LoggerClass - INFO - Creating match_id
+2025-07-07 19:27:50,703 - root - INFO - Formatted match_date: 0    18042008
+Name: formatted_date, dtype: object
+2025-07-07 19:27:50,705 - root - INFO - Created match_id: 0    5789718042008
+Name: match_id, dtype: object
+2025-07-07 19:27:50,712 - LoggerClass - INFO - Converting data types
+2025-07-07 19:27:50,727 - LoggerClass - INFO - Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+2025-07-07 19:28:02,889 - LoggerClass - ERROR - Error saving data to matchesStat_match.csv: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-07-07 19:28:26,193 - DataMerger - INFO - Merging table matchesStat_match into group matchStat
+2025-07-07 19:28:33,527 - DataMerger - INFO - Saved merged data for group matchStat to espn_data\matchStat_merged.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Splitting max_dismissals column
+Converting data types
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using venueStats_transform
+Using transformer: venueStats_transform
+Transforming venue statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\venueStats_transform_transformed.csv
+Transforming data using venueStats_transform
+Using transformer: venueStats_transform
+Transforming venue statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\venueStats_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Could not convert column batting_position to <class 'int'>: Unable to parse string "1st" at position 0
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Could not convert column batting_position to <class 'int'>: Unable to parse string "1st" at position 0
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using matchStat_transform
+Using transformer: matchStat_transform
+Transforming match statistics
+Handling null values
+Splitting margin column
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\matchStat_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Could not convert column highest_score to <class 'int'>: Unable to parse string "nan" at position 2
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerCareer_transform
+Using transformer: playerCareer_transform
+Transforming player career statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Splitting max_dismissals column
+Converting data types
+Saved transformed data to transformed_data\playerCareer_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Could not convert column runs_batting to <class 'int'>: Unable to parse string "nan" at position 5
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Could not convert column overs_bowled to <class 'float'>: Unable to parse string "TDNB" at position 5302
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using playerInningStat_transform
+Using transformer: playerInningStat_transform
+Transforming player innings statistics
+Handling null values
+Handling asterisk values
+Creating match_id
+Converting data types
+Saved transformed data to transformed_data\playerInningStat_transform_transformed.csv
+Transforming data using venueStats_transform
+Using transformer: venueStats_transform
+Transforming venue statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\venueStats_transform_transformed.csv
+Transforming data using venueStats_transform
+Using transformer: venueStats_transform
+Transforming venue statistics
+Handling null values
+Splitting span column
+Handling asterisk values
+Converting data types
+Saved transformed data to transformed_data\venueStats_transform_transformed.csv

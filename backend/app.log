@@ -1,0 +1,63 @@
+2025-09-02 23:04:04,635 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:04:04,719 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000024774FCDD60>
+2025-09-02 23:04:04,719 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:07:04,393 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:07:04,465 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000001D0BF89B2C0>
+2025-09-02 23:07:04,466 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:10:29,626 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:10:29,701 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000001E341C6B440>
+2025-09-02 23:10:29,702 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:14:04,528 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:14:04,613 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000018DA0FBF2C0>
+2025-09-02 23:14:04,613 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:15:03,296 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:15:03,371 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x00000295579F61E0>
+2025-09-02 23:15:47,065 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:15:47,152 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000013713A4F200>
+2025-09-02 23:17:56,342 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:17:56,530 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x00000173C77575F0>
+2025-09-02 23:17:56,530 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:17:56,530 - INFO - Team selection result: WK=[28081, 595978] BAT=[1460385, 44828, 1161050] AR=[714451, 662973] BOWL=[826915, 311592, 510530, 1449074] captain_id=28081 vice_captain_id=510530
+2025-09-02 23:19:11,354 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:19:11,432 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000002721EB5B410>
+2025-09-02 23:19:11,433 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:25:18,836 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:25:18,912 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000001DCAE327410>
+2025-09-02 23:25:18,912 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-02 23:33:32,892 - INFO - Creating team for match_id: 5831703092025
+2025-09-02 23:33:33,086 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000012F4AE774D0>
+2025-09-02 23:33:33,086 - INFO - Processing team selection for match_id: 5831703092025
+2025-09-06 16:35:49,314 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 16:38:31,114 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000001AC419E5D00>
+2025-09-06 16:39:58,221 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 16:46:31,132 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 16:46:37,027 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000001AC41A77BF0>
+2025-09-06 16:46:37,778 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 17:07:47,398 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 17:07:52,873 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000028A1083F2C0>
+2025-09-06 17:07:53,637 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 17:08:05,600 - INFO - Team selection result: match_id=5804015092025 selected_players=[PlayerPrediction(player_id=28081, predicted_points=68.0, is_captain=True, is_vice_captain=False, final_points=136.0), PlayerPrediction(player_id=662235, predicted_points=76.0, is_captain=False, is_vice_captain=False, final_points=76.0), PlayerPrediction(player_id=446763, predicted_points=56.0, is_captain=False, is_vice_captain=False, final_points=56.0), PlayerPrediction(player_id=477021, predicted_points=64.0, is_captain=False, is_vice_captain=False, final_points=64.0), PlayerPrediction(player_id=325012, predicted_points=100.0, is_captain=False, is_vice_captain=False, final_points=100.0), PlayerPrediction(player_id=325026, predicted_points=93.0, is_captain=False, is_vice_captain=False, final_points=93.0), PlayerPrediction(player_id=26421, predicted_points=77.0, is_captain=False, is_vice_captain=False, final_points=77.0), PlayerPrediction(player_id=377534, predicted_points=79.0, is_captain=False, is_vice_captain=False, final_points=79.0), PlayerPrediction(player_id=510530, predicted_points=78.0, is_captain=False, is_vice_captain=False, final_points=78.0), PlayerPrediction(player_id=826915, predicted_points=87.0, is_captain=False, is_vice_captain=True, final_points=130.5), PlayerPrediction(player_id=430246, predicted_points=76.0, is_captain=False, is_vice_captain=False, final_points=76.0)] available_alternates=[PlayerPrediction(player_id=234675, predicted_points=63.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=379140, predicted_points=77.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=497121, predicted_points=41.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=662973, predicted_points=100.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=714451, predicted_points=52.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=942645, predicted_points=63.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=959767, predicted_points=91.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1060380, predicted_points=48.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1070665, predicted_points=37.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1125688, predicted_points=86.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1131570, predicted_points=32.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1175428, predicted_points=51.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1182529, predicted_points=66.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1194795, predicted_points=44.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1292497, predicted_points=81.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1452455, predicted_points=100.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=493773, predicted_points=50.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=625960, predicted_points=61.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=642519, predicted_points=35.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=696401, predicted_points=75.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=777515, predicted_points=34.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=777815, predicted_points=45.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=819429, predicted_points=60.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1050545, predicted_points=60.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1070196, predicted_points=42.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1125976, predicted_points=88.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1151273, predicted_points=69.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1161024, predicted_points=70.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1168641, predicted_points=72.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1175456, predicted_points=94.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1213979, predicted_points=81.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1316430, predicted_points=61.0, is_captain=False, is_vice_captain=False, final_points=None), PlayerPrediction(player_id=1339698, predicted_points=30.0, is_captain=False, is_vice_captain=False, final_points=None)] total_predicted_score=965.5
+2025-09-06 20:12:31,804 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:12:31,887 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x00000220F0680710>
+2025-09-06 20:12:31,887 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:14:15,719 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:14:15,848 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x00000201A7A27EF0>
+2025-09-06 20:14:15,848 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:18:11,842 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:18:11,966 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000002039B211160>
+2025-09-06 20:18:11,966 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:18:33,590 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:18:33,592 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000002039B25A7E0>
+2025-09-06 20:18:33,592 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:19:16,339 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:19:16,343 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x000002039B2843B0>
+2025-09-06 20:19:16,343 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:21:22,586 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:21:22,719 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000027D564AD1F0>
+2025-09-06 20:21:22,719 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:21:50,832 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:21:50,837 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000027D564FEBD0>
+2025-09-06 20:21:50,837 - INFO - Processing team selection for match_id: 5804015092025
+2025-09-06 20:29:01,409 - INFO - Creating team for match_id: 5804015092025
+2025-09-06 20:29:01,529 - INFO - Match fetched: <models.models.UpcomingMatches object at 0x0000018B06EDD3D0>
+2025-09-06 20:29:01,530 - INFO - Processing team selection for match_id: 5804015092025

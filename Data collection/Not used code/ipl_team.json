@@ -1,0 +1,79 @@
+{
+  "teams": [
+    {
+      "team_id": "628333",
+      "short_name": "SRH",
+      "full_name": "Sunrisers Hyderabad"
+    },
+    {
+      "team_id": "335971",
+      "short_name": "KKR",
+      "full_name": "Kolkata Knight Riders"
+    },
+    {
+      "team_id": "335970",
+      "short_name": "RCB",
+      "full_name": "Royal Challengers Bengaluru"
+    },
+    {
+      "team_id": "335973",
+      "short_name": "Kings XI",
+      "full_name": "Punjab Kings"
+    },
+    {
+      "team_id": "335975",
+      "short_name": "Daredevils",
+      "full_name": "Delhi Capitals"
+    },
+    {
+      "team_id": "1298768",
+      "short_name": "LSG",
+      "full_name": "Lucknow Super Giants"
+    },
+    {
+      "team_id": "335978",
+      "short_name": "MI",
+      "full_name": "Mumbai Indians"
+    },
+    {
+      "team_id": "335974",
+      "short_name": "CSK",
+      "full_name": "Chennai Super Kings"
+    },
+    {
+      "team_id": "335977",
+      "short_name": "RR",
+      "full_name": "Rajasthan Royals"
+    },
+    {
+      "team_id": "1298769",
+      "short_name": "GT",
+      "full_name": "Gujarat Titans"
+    },
+    {
+      "team_id": "335980",
+      "short_name": "Chargers",
+      "full_name": "Deccan Chargers"
+    },
+    {
+      "team_id": "968725",
+      "short_name": "Guj Lions",
+      "full_name": "Gujarat Lions"
+    },
+    {
+      "team_id": "968721",
+      "short_name": "Supergiant",
+      "full_name": "Rising Pune Supergiant"
+    },
+    {
+      "team_id": "474666",
+      "short_name": "Warriors",
+      "full_name": "Pune Warriors"
+    },
+    {
+      "team_id": "474668",
+      "short_name": "Kochi",
+      "full_name": "Kochi Tuskers Kerala"
+    }
+  ]
+}
